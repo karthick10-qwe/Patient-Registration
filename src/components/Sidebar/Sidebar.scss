@@ -1,0 +1,58 @@
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu-item {
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 14px 18px;
+  transition: all 0.3s ease;
+}
+
+.menu-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-item:hover {
+  background: #f3f7f7;
+}
+
+.menu-item.active {
+  background: #dff2ef;
+}
+
+.menu-item.active svg {
+  color: #0f9ca6;
+}
+
+.menu-item.active p {
+  color: #0f9ca6;
+  font-weight: 600;
+}
+.locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.locked:hover {
+  background: transparent;
+}
+
+.menu-item {
+  cursor: pointer;
+}
+
+.active {
+  background: #e6f7f5;
+  border-radius: 10px;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}

@@ -1,0 +1,30 @@
+.progress-card {
+  margin-top: auto;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.progress-title {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  margin-bottom: 12px !important;
+}
+
+.progress-percentage {
+  color: #0f9ca6;
+  font-weight: 600 !important;
+  margin-bottom: 12px !important;
+}
+
+.MuiLinearProgress-root {
+  height: 8px !important;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.progress-time {
+  color: #6b7280;
+  font-size: 14px !important;
+}

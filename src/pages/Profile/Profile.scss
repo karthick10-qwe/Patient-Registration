@@ -1,0 +1,56 @@
+.profile-card {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.profile-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  font-weight: 600;
+}
+
+.section-divider {
+  margin: 20px 0;
+}
+
+.section-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.files-list {
+  margin-top: 10px;
+
+  .MuiTypography-root {
+    margin-bottom: 5px;
+  }
+}
+
+.button-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+strong {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .profile-card {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .profile-title {
+    font-size: 1.8rem;
+  }
+}

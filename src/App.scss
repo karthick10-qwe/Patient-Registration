@@ -1,0 +1,51 @@
+@import './styles/variables.scss';
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: $slate-50;
+}
+
+.app-body {
+  display: flex;
+  flex-grow: 1;
+  margin-top: 70px; // Offset for the fixed header height
+  position: relative;
+  min-height: calc(100vh - 70px);
+}
+
+// Main Working Container on the Right
+.app-main-content {
+  flex-grow: 1;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: calc(100vh - 70px);
+  overflow-y: auto;
+  transition: $transition-normal;
+
+  @include tablet {
+    padding: 24px;
+  }
+
+  @include mobile {
+    padding: 16px;
+  }
+
+  .main-content-inner {
+    width: 100%;
+    max-width: 800px; // Standard form max width
+    animation: fadeIn 0.4s ease-out;
+  }
+
+  // Full screen styling for the Success page (no sidebar gap)
+  &.success-full-width {
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

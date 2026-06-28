@@ -1,0 +1,55 @@
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+  gap: 24px;
+}
+
+.header-content {
+  flex: 1;
+}
+
+.page-title {
+  font-size: 48px !important;
+  font-weight: 700 !important;
+  color: #111827;
+  margin-bottom: 12px !important;
+}
+
+.page-description {
+  max-width: 550px;
+  color: #6b7280;
+  line-height: 1.6 !important;
+}
+
+.support-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.support-icon {
+  color: #6b7280;
+}
+
+.help-text {
+  color: #9ca3af;
+  font-size: 14px !important;
+}
+
+.support-link {
+  color: #0f9ca6;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+  }
+
+  .page-title {
+    font-size: 32px !important;
+  }
+}
